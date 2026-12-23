@@ -1,5 +1,11 @@
 [
   {
+    "title": "Launcher frissítés v1.0.22",
+    "date": "2026-12-23",
+    "tag": "Újdonság",
+    "body": "Megérkezett a hivatalos Discord fiók-összekötés! A fejlécből vagy a Beállításokból 1 kattintással összekötheted a Discord fiókodat — a játék indítása innentől összekötött Discord fiókkal működik, a Hibajelentésnél pedig már csak a játékos (IC) nevedet kell megadni, a Discord fiókod automatikusan csatolásra kerül."
+  },
+  {
     "title": "Launcher frissítés v1.0.21",
     "date": "2026-12-23",
     "tag": "Javítás",
