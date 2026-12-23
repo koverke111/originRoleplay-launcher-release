@@ -1,5 +1,11 @@
 [
   {
+    "title": "Launcher frissítés v1.0.23",
+    "date": "2026-12-23",
+    "tag": "Design",
+    "body": "Átdolgoztuk a Hibajelentés oldalt egy modern, teljesen statikus 2 oszlopos elrendezésre (görgetősáv nélkül), a Beállítások is görgetés nélkül elfér, a teljes launcher pedig metál arany fényéleket, lélegző háttérfényt és kattintásra frissülő szerverstátuszt kapott."
+  },
+  {
     "title": "Launcher frissítés v1.0.22",
     "date": "2026-12-23",
     "tag": "Újdonság",
