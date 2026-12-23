@@ -1,216 +1,245 @@
 [
     {
-        "tag":  "Újdonság",
-        "version":  "v1.0.26",
-        "details":  {
-                        "tip":  "💡 Tipp: A részletező ablakot az Esc gombbal vagy az ablakon kívülre kattintva is gyorsan bezárhatod!",
-                        "intro":  "🎉 Az Újdonságok oldal mostantól sokkal átláthatóbb és részletesebb lett! Bármelyik kártyára kattintva megnyílik a teljes kiadási leírás.",
-                        "highlights":  [
-                                           {
-                                               "icon":  "📰",
-                                               "title":  "Kattintható hírkártyák",
-                                               "text":  "Minden hír és frissítés megnyitható egy elegáns, logós részletező ablakban, hogy semmiről ne maradj le."
-                                           },
-                                           {
-                                               "icon":  "✨",
-                                               "title":  "Átlátható változáslista",
-                                               "text":  "Az új funkciók, dizájnfrissítések és javítások ikonokkal és pontokba szedve, könnyen olvashatóan jelennek meg."
-                                           },
-                                           {
-                                               "icon":  "⚡",
-                                               "title":  "Azonnal frissülő tartalom",
-                                               "text":  "Az új hírek és szerverközlemények azonnal megjelennek a launcherben, újratelepítés nélkül is."
-                                           }
-                                       ]
-                    },
+        "title":  "Azonnali frissítés-ellenőrzés játék indításakor",
+        "version":  "v1.0.27",
         "date":  "2026-12-23",
+        "tag":  "Javítás",
         "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
-        "title":  "Megnyitható, részletes Újdonságok!",
-        "body":  "Mostantól minden hírre és frissítésre rákattinthatsz, hogy egy szép, részletes ablakban olvasd el az összes újdonságot!"
-    },
-    {
-        "tag":  "Újdonság",
-        "version":  "v1.0.25",
+        "body":  "A launcher mostantól 5 percenként ellenőrzi az új verziókat, és a JÁTÉK gombra kattintva is azonnal leellenőrzi, hogy érkezett-e új frissítés!",
         "details":  {
-                        "tip":  "💡 Tipp: A legújabb funkciók és hibajavítások miatt mindig érdemes a zöld Frissítés! gombot választani.",
-                        "intro":  "🛡️ Hogy mindenki a legfrissebb, legstabilabb launcherrel lépjen fel a szerverre, egy praktikus emlékeztetőt adtunk a játék indításához.",
+                        "tip":  "💡 Tipp: Ha nincs internetkapcsolat az ellenőrzés pillanatában, a launcher nem várakozik feleslegesen — 2 másodpercen belül továbbenged.",
+                        "intro":  "⚡ Kijavítottuk a frissítés-figyelő időzítését, így akkor is azonnal értesülsz az új verzióról, ha már nyitva volt a launcher.",
                         "highlights":  [
                                            {
-                                               "icon":  "🟢",
-                                               "title":  "Azonnali Frissítés! gomb",
-                                               "text":  "Ha új kiadás érkezett, a felugró ablakban egyetlen kattintással elindíthatod a frissítés letöltését és telepítését."
+                                               "icon":  "🔍",
+                                               "title":  "Élő ellenőrzés a JÁTÉK gombnál",
+                                               "text":  "Ha épp most jelent meg egy új verzió, a JÁTÉK gombra kattintva rögtön felugrik a Figyelmeztetés ablak a Frissítés! és Mégis játszom gombokkal."
                                            },
                                            {
-                                               "icon":  "🎮",
-                                               "title":  "Mégis játszom opció",
-                                               "text":  "Ha épp sietsz a szerverre és később frissítenél, a piros keretes gombbal azonnal elindíthatod a játékot."
-                                           },
-                                           {
-                                               "icon":  "📐",
-                                               "title":  "Letisztult Hibajelentés panel",
-                                               "text":  "A Hibajelentés oldalon a Játékos (IC) név mező elhelyezése is pontosabb és szellősebb lett."
+                                               "icon":  "⏱️",
+                                               "title":  "Gyakoribb háttérellenőrzés",
+                                               "text":  "A launcher mostantól 5 percenként csendben ellenőrzi, érkezett-e frissítés, így nem kell újraindítanod."
                                            }
                                        ]
-                    },
-        "date":  "2026-12-23",
-        "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
-        "title":  "Frissítési figyelmeztetés játék indításakor",
-        "body":  "Ha új verzió érhető el és a JÁTÉK gombra kattintasz, egy elegáns figyelmeztető ablak segít 1 kattintással frissíteni — vagy ha akarod, így is játszhatsz."
+                    }
     },
     {
-        "tag":  "Design",
-        "version":  "v1.0.24",
-        "details":  {
-                        "tip":  "💡 Tipp: A Beállítások és az Elérhetőségek oldal is teljesen görgetésmentes, letisztult elrendezést kapott!",
-                        "intro":  "🎨 A visszajelzéseitek alapján alaposan átdolgoztuk a Hibajelentés felületét és az egész launcher apró vizuális részleteit.",
-                        "highlights":  [
-                                           {
-                                               "icon":  "📋",
-                                               "title":  "2 oszlopos, statikus Hibajelentés",
-                                               "text":  "Bal oldalon kényelmesen kiválaszthatod a kategóriát, prioritást és az IC nevedet, jobb oldalon pedig bőséges helyed van a részletes leírásnak."
-                                           },
-                                           {
-                                               "icon":  "🖼️",
-                                               "title":  "Képernyőkép csatolása",
-                                               "text":  "Akár képernyőképet is csatolhatsz a hibajelentésedhez, ami azonnal eljut a csapatunkhoz."
-                                           },
-                                           {
-                                               "icon":  "🔄",
-                                               "title":  "Kattintásra frissülő szerverstátusz",
-                                               "text":  "Az alsó sávban az Online / Ping dobozra kattintva bármikor azonnal újramérheted a szerver állapotát."
-                                           }
-                                       ]
-                    },
-        "date":  "2026-12-23",
-        "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
-        "title":  "Teljesen megújult Hibajelentés \u0026 prémium megjelenés",
-        "body":  "Modern 2 oszlopos Hibajelentés oldal görgetés nélkül, letisztult kategória-választóval, képernyőkép csatolással és gyors szerverstátusz frissítéssel."
-    },
-    {
-        "tag":  "Újdonság",
-        "version":  "v1.0.22",
-        "details":  {
-                        "tip":  "💡 Tipp: A Beállítások menüben bármikor megtekintheted, újrakötheted vagy leválaszthatod a Discord fiókodat.",
-                        "intro":  "🔗 Megérkezett a hivatalos Discord fiók-összekötés, amivel még gyorsabb és kényelmesebb a közösségi élmény.",
-                        "highlights":  [
-                                           {
-                                               "icon":  "👤",
-                                               "title":  "Discord profilkép a fejlécben",
-                                               "text":  "Összekötés után a jobb felső sarokban megjelenik a Discord profilképed és a @felhasználóneved."
-                                           },
-                                           {
-                                               "icon":  "🔒",
-                                               "title":  "Biztonságos játék indítás",
-                                               "text":  "A szerverre való csatlakozás összekötött Discord fiókkal működik — ha még nem kötötted össze, a JÁTÉK gomb rögtön segít benne."
-                                           },
-                                           {
-                                               "icon":  "💬",
-                                               "title":  "Automatikus adatok a Hibajelentésnél",
-                                               "text":  "Hibajelentés küldésekor elég csak a játékos (IC) nevedet beírni, a Discord fiókodat automatikusan látjuk, így gyorsabban tudunk válaszolni."
-                                           }
-                                       ]
-                    },
-        "date":  "2026-12-23",
-        "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
-        "title":  "Hivatalos Discord fiók-összekötés",
-        "body":  "1 kattintással összekötheted a Discord fiókodat a launcherrel — a profilképed megjelenik a fejlécben, és a hibajelentéseknél sem kell többé megadni a Discord nevedet!"
-    },
-    {
-        "tag":  "Design",
-        "version":  "v1.0.20",
-        "details":  {
-                        "tip":  "💡 Tipp: A szerver IP címét a Főoldalon egyetlen kattintással továbbra is a vágólapra másolhatod!",
-                        "intro":  "✨ Új, prémium arculatot öltött az originRoleplay Launcher: sötét üveg felületek és elegáns metál arany részletek minden képernyőn.",
-                        "highlights":  [
-                                           {
-                                               "icon":  "🏆",
-                                               "title":  "Prémium fekete–arany megjelenés",
-                                               "text":  "A főoldal, a gombok, a kártyák és a betöltő ablak is egységes, elegáns arany–antracit színvilágot kapott."
-                                           },
-                                           {
-                                               "icon":  "🌐",
-                                               "title":  "Átláthatóbb Elérhetőségek oldal",
-                                               "text":  "Felül egy kiemelt Discord közösségi kártya vár, alatta pedig a Weboldal \u0026 UCP és a Szerverszabályzat kapott modern megjelenést."
-                                           }
-                                       ]
-                    },
-        "date":  "2026-12-23",
-        "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
-        "title":  "Szálcsiszolt metál arany dizájn \u0026 új Elérhetőségek",
-        "body":  "Elegáns, meleg szálcsiszolt arany színvilágot kapott az egész launcher és az indító ablak, az Elérhetőségek oldal pedig teljesen megújult."
-    },
-    {
-        "tag":  "Frissítés",
-        "version":  "v1.0.16",
-        "details":  {
-                        "intro":  "🚀 Mostantól már az asztali ikonra kattintás pillanatában egy látványos, kompakt betöltő ablak fogad.",
-                        "highlights":  [
-                                           {
-                                               "icon":  "✨",
-                                               "title":  "Elegáns indító (loading) ablak",
-                                               "text":  "Animált arany keretfénnyel, forgó logó-glóriával és egyenletesen számoló 0%–100% csíkkal mutatja a betöltés lépéseit."
-                                           },
-                                           {
-                                               "icon":  "⚡",
-                                               "title":  "Gyorsabb indulás és frissítés-visszajelzés",
-                                               "text":  "Gyorsabban megtalálja az MTA:SA klienst, frissítés letöltésekor pedig azonnal mutatja az előkészítést és az élő letöltési sebességet (MB/s)."
-                                           }
-                                       ]
-                    },
-        "date":  "2026-12-22",
-        "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
-        "title":  "Modern neon indító (loading) ablak \u0026 gyorsabb indulás",
-        "body":  "Új, lekerekített indító ablak 0%–100%-os betöltési csíkkal, gyorsabb MTA felismerés és élő letöltési sebesség kijelzés frissítéskor."
-    },
-    {
-        "tag":  "Közlemény",
-        "details":  {
-                        "tip":  "💡 Tipp: Ha még nincs fenn a gépeden az MTA:SA, a Beállításokban megadhatod az elérési utat, vagy 1 kattintással megnyithatod a letöltési oldalt.",
-                        "intro":  "👋 Köszöntünk az originRoleplay hivatalos launcherében! Mindent egy helyre gyűjtöttünk, hogy egyetlen kattintással csatlakozhass a közösséghez.",
-                        "highlights":  [
-                                           {
-                                               "icon":  "🎮",
-                                               "title":  "Egykattintásos csatlakozás",
-                                               "text":  "A launcher automatikusan felismeri az MTA:SA telepítésedet, és azonnal csatlakoztat a szerverre."
-                                           },
-                                           {
-                                               "icon":  "👥",
-                                               "title":  "Élő játékoslista és ping",
-                                               "text":  "Indítás előtt is láthatod, hányan vannak online, mekkora a válaszidő, és név szerint rákereshetsz a barátaidra."
-                                           },
-                                           {
-                                               "icon":  "💜",
-                                               "title":  "Discord Rich Presence",
-                                               "text":  "A Discord profilodon élőben megjelenik, hogy az originRoleplay Launchert használod, a szerver aktuális játékosszámával."
-                                           }
-                                       ]
-                    },
-        "date":  "2026-12-22",
-        "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
-        "title":  "Üdv az originRoleplay launcherben!",
-        "body":  "Elindult a hivatalos originRoleplay MTA:SA launcher automatikus frissítéssel, élő szerverstátusszal, játékoslistával és Discord Rich Presence támogatással."
-    },
-    {
-        "tag":  "Közösség",
-        "details":  {
-                        "tip":  "💡 Tipp: A Főoldalon vagy az Elérhetőségek menüben 1 kattintással megnyithatod a meghívó linket!",
-                        "intro":  "💬 A közösségünk szíve a Discord szerverünk — itt értesülhetsz elsőként minden eseményről, nyereményjátékról és frissítésről!",
-                        "highlights":  [
-                                           {
-                                               "icon":  "📢",
-                                               "title":  "Hírek és fejlesztési naplók",
-                                               "text":  "Minden szerverfrissítésről és közelgő eseményről azonnal értesítést kapsz."
-                                           },
-                                           {
-                                               "icon":  "🤝",
-                                               "title":  "Gyors támogatás és frakciók",
-                                               "text":  "Ha elakadtál, az admincsapat gyorsan segít, és itt jelentkezhetsz frakciókba vagy csapattagnak is."
-                                           }
-                                       ]
-                    },
-        "date":  "2026-12-22",
-        "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
-        "title":  "Csatlakozz a Discord szerverünkhöz!",
-        "body":  "A legfrissebb hírekért, fejlesztési naplókért, frakciókérelmekért és segítségkérésért csatlakozz a hivatalos Discord közösségünkhöz!"
+        "value":  [
+                      {
+                          "tag":  "Újdonság",
+                          "version":  "v1.0.26",
+                          "details":  {
+                                          "tip":  "💡 Tipp: A részletező ablakot az Esc gombbal vagy az ablakon kívülre kattintva is gyorsan bezárhatod!",
+                                          "intro":  "🎉 Az Újdonságok oldal mostantól sokkal átláthatóbb és részletesebb lett! Bármelyik kártyára kattintva megnyílik a teljes kiadási leírás.",
+                                          "highlights":  [
+                                                             {
+                                                                 "icon":  "📰",
+                                                                 "title":  "Kattintható hírkártyák",
+                                                                 "text":  "Minden hír és frissítés megnyitható egy elegáns, logós részletező ablakban, hogy semmiről ne maradj le."
+                                                             },
+                                                             {
+                                                                 "icon":  "✨",
+                                                                 "title":  "Átlátható változáslista",
+                                                                 "text":  "Az új funkciók, dizájnfrissítések és javítások ikonokkal és pontokba szedve, könnyen olvashatóan jelennek meg."
+                                                             },
+                                                             {
+                                                                 "icon":  "⚡",
+                                                                 "title":  "Azonnal frissülő tartalom",
+                                                                 "text":  "Az új hírek és szerverközlemények azonnal megjelennek a launcherben, újratelepítés nélkül is."
+                                                             }
+                                                         ]
+                                      },
+                          "date":  "2026-12-23",
+                          "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
+                          "title":  "Megnyitható, részletes Újdonságok!",
+                          "body":  "Mostantól minden hírre és frissítésre rákattinthatsz, hogy egy szép, részletes ablakban olvasd el az összes újdonságot!"
+                      },
+                      {
+                          "tag":  "Újdonság",
+                          "version":  "v1.0.25",
+                          "details":  {
+                                          "tip":  "💡 Tipp: A legújabb funkciók és hibajavítások miatt mindig érdemes a zöld Frissítés! gombot választani.",
+                                          "intro":  "🛡️ Hogy mindenki a legfrissebb, legstabilabb launcherrel lépjen fel a szerverre, egy praktikus emlékeztetőt adtunk a játék indításához.",
+                                          "highlights":  [
+                                                             {
+                                                                 "icon":  "🟢",
+                                                                 "title":  "Azonnali Frissítés! gomb",
+                                                                 "text":  "Ha új kiadás érkezett, a felugró ablakban egyetlen kattintással elindíthatod a frissítés letöltését és telepítését."
+                                                             },
+                                                             {
+                                                                 "icon":  "🎮",
+                                                                 "title":  "Mégis játszom opció",
+                                                                 "text":  "Ha épp sietsz a szerverre és később frissítenél, a piros keretes gombbal azonnal elindíthatod a játékot."
+                                                             },
+                                                             {
+                                                                 "icon":  "📐",
+                                                                 "title":  "Letisztult Hibajelentés panel",
+                                                                 "text":  "A Hibajelentés oldalon a Játékos (IC) név mező elhelyezése is pontosabb és szellősebb lett."
+                                                             }
+                                                         ]
+                                      },
+                          "date":  "2026-12-23",
+                          "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
+                          "title":  "Frissítési figyelmeztetés játék indításakor",
+                          "body":  "Ha új verzió érhető el és a JÁTÉK gombra kattintasz, egy elegáns figyelmeztető ablak segít 1 kattintással frissíteni — vagy ha akarod, így is játszhatsz."
+                      },
+                      {
+                          "tag":  "Design",
+                          "version":  "v1.0.24",
+                          "details":  {
+                                          "tip":  "💡 Tipp: A Beállítások és az Elérhetőségek oldal is teljesen görgetésmentes, letisztult elrendezést kapott!",
+                                          "intro":  "🎨 A visszajelzéseitek alapján alaposan átdolgoztuk a Hibajelentés felületét és az egész launcher apró vizuális részleteit.",
+                                          "highlights":  [
+                                                             {
+                                                                 "icon":  "📋",
+                                                                 "title":  "2 oszlopos, statikus Hibajelentés",
+                                                                 "text":  "Bal oldalon kényelmesen kiválaszthatod a kategóriát, prioritást és az IC nevedet, jobb oldalon pedig bőséges helyed van a részletes leírásnak."
+                                                             },
+                                                             {
+                                                                 "icon":  "🖼️",
+                                                                 "title":  "Képernyőkép csatolása",
+                                                                 "text":  "Akár képernyőképet is csatolhatsz a hibajelentésedhez, ami azonnal eljut a csapatunkhoz."
+                                                             },
+                                                             {
+                                                                 "icon":  "🔄",
+                                                                 "title":  "Kattintásra frissülő szerverstátusz",
+                                                                 "text":  "Az alsó sávban az Online / Ping dobozra kattintva bármikor azonnal újramérheted a szerver állapotát."
+                                                             }
+                                                         ]
+                                      },
+                          "date":  "2026-12-23",
+                          "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
+                          "title":  "Teljesen megújult Hibajelentés \u0026 prémium megjelenés",
+                          "body":  "Modern 2 oszlopos Hibajelentés oldal görgetés nélkül, letisztult kategória-választóval, képernyőkép csatolással és gyors szerverstátusz frissítéssel."
+                      },
+                      {
+                          "tag":  "Újdonság",
+                          "version":  "v1.0.22",
+                          "details":  {
+                                          "tip":  "💡 Tipp: A Beállítások menüben bármikor megtekintheted, újrakötheted vagy leválaszthatod a Discord fiókodat.",
+                                          "intro":  "🔗 Megérkezett a hivatalos Discord fiók-összekötés, amivel még gyorsabb és kényelmesebb a közösségi élmény.",
+                                          "highlights":  [
+                                                             {
+                                                                 "icon":  "👤",
+                                                                 "title":  "Discord profilkép a fejlécben",
+                                                                 "text":  "Összekötés után a jobb felső sarokban megjelenik a Discord profilképed és a @felhasználóneved."
+                                                             },
+                                                             {
+                                                                 "icon":  "🔒",
+                                                                 "title":  "Biztonságos játék indítás",
+                                                                 "text":  "A szerverre való csatlakozás összekötött Discord fiókkal működik — ha még nem kötötted össze, a JÁTÉK gomb rögtön segít benne."
+                                                             },
+                                                             {
+                                                                 "icon":  "💬",
+                                                                 "title":  "Automatikus adatok a Hibajelentésnél",
+                                                                 "text":  "Hibajelentés küldésekor elég csak a játékos (IC) nevedet beírni, a Discord fiókodat automatikusan látjuk, így gyorsabban tudunk válaszolni."
+                                                             }
+                                                         ]
+                                      },
+                          "date":  "2026-12-23",
+                          "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
+                          "title":  "Hivatalos Discord fiók-összekötés",
+                          "body":  "1 kattintással összekötheted a Discord fiókodat a launcherrel — a profilképed megjelenik a fejlécben, és a hibajelentéseknél sem kell többé megadni a Discord nevedet!"
+                      },
+                      {
+                          "tag":  "Design",
+                          "version":  "v1.0.20",
+                          "details":  {
+                                          "tip":  "💡 Tipp: A szerver IP címét a Főoldalon egyetlen kattintással továbbra is a vágólapra másolhatod!",
+                                          "intro":  "✨ Új, prémium arculatot öltött az originRoleplay Launcher: sötét üveg felületek és elegáns metál arany részletek minden képernyőn.",
+                                          "highlights":  [
+                                                             {
+                                                                 "icon":  "🏆",
+                                                                 "title":  "Prémium fekete–arany megjelenés",
+                                                                 "text":  "A főoldal, a gombok, a kártyák és a betöltő ablak is egységes, elegáns arany–antracit színvilágot kapott."
+                                                             },
+                                                             {
+                                                                 "icon":  "🌐",
+                                                                 "title":  "Átláthatóbb Elérhetőségek oldal",
+                                                                 "text":  "Felül egy kiemelt Discord közösségi kártya vár, alatta pedig a Weboldal \u0026 UCP és a Szerverszabályzat kapott modern megjelenést."
+                                                             }
+                                                         ]
+                                      },
+                          "date":  "2026-12-23",
+                          "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
+                          "title":  "Szálcsiszolt metál arany dizájn \u0026 új Elérhetőségek",
+                          "body":  "Elegáns, meleg szálcsiszolt arany színvilágot kapott az egész launcher és az indító ablak, az Elérhetőségek oldal pedig teljesen megújult."
+                      },
+                      {
+                          "tag":  "Frissítés",
+                          "version":  "v1.0.16",
+                          "details":  {
+                                          "intro":  "🚀 Mostantól már az asztali ikonra kattintás pillanatában egy látványos, kompakt betöltő ablak fogad.",
+                                          "highlights":  [
+                                                             {
+                                                                 "icon":  "✨",
+                                                                 "title":  "Elegáns indító (loading) ablak",
+                                                                 "text":  "Animált arany keretfénnyel, forgó logó-glóriával és egyenletesen számoló 0%–100% csíkkal mutatja a betöltés lépéseit."
+                                                             },
+                                                             {
+                                                                 "icon":  "⚡",
+                                                                 "title":  "Gyorsabb indulás és frissítés-visszajelzés",
+                                                                 "text":  "Gyorsabban megtalálja az MTA:SA klienst, frissítés letöltésekor pedig azonnal mutatja az előkészítést és az élő letöltési sebességet (MB/s)."
+                                                             }
+                                                         ]
+                                      },
+                          "date":  "2026-12-22",
+                          "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
+                          "title":  "Modern neon indító (loading) ablak \u0026 gyorsabb indulás",
+                          "body":  "Új, lekerekített indító ablak 0%–100%-os betöltési csíkkal, gyorsabb MTA felismerés és élő letöltési sebesség kijelzés frissítéskor."
+                      },
+                      {
+                          "tag":  "Közlemény",
+                          "details":  {
+                                          "tip":  "💡 Tipp: Ha még nincs fenn a gépeden az MTA:SA, a Beállításokban megadhatod az elérési utat, vagy 1 kattintással megnyithatod a letöltési oldalt.",
+                                          "intro":  "👋 Köszöntünk az originRoleplay hivatalos launcherében! Mindent egy helyre gyűjtöttünk, hogy egyetlen kattintással csatlakozhass a közösséghez.",
+                                          "highlights":  [
+                                                             {
+                                                                 "icon":  "🎮",
+                                                                 "title":  "Egykattintásos csatlakozás",
+                                                                 "text":  "A launcher automatikusan felismeri az MTA:SA telepítésedet, és azonnal csatlakoztat a szerverre."
+                                                             },
+                                                             {
+                                                                 "icon":  "👥",
+                                                                 "title":  "Élő játékoslista és ping",
+                                                                 "text":  "Indítás előtt is láthatod, hányan vannak online, mekkora a válaszidő, és név szerint rákereshetsz a barátaidra."
+                                                             },
+                                                             {
+                                                                 "icon":  "💜",
+                                                                 "title":  "Discord Rich Presence",
+                                                                 "text":  "A Discord profilodon élőben megjelenik, hogy az originRoleplay Launchert használod, a szerver aktuális játékosszámával."
+                                                             }
+                                                         ]
+                                      },
+                          "date":  "2026-12-22",
+                          "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
+                          "title":  "Üdv az originRoleplay launcherben!",
+                          "body":  "Elindult a hivatalos originRoleplay MTA:SA launcher automatikus frissítéssel, élő szerverstátusszal, játékoslistával és Discord Rich Presence támogatással."
+                      },
+                      {
+                          "tag":  "Közösség",
+                          "details":  {
+                                          "tip":  "💡 Tipp: A Főoldalon vagy az Elérhetőségek menüben 1 kattintással megnyithatod a meghívó linket!",
+                                          "intro":  "💬 A közösségünk szíve a Discord szerverünk — itt értesülhetsz elsőként minden eseményről, nyereményjátékról és frissítésről!",
+                                          "highlights":  [
+                                                             {
+                                                                 "icon":  "📢",
+                                                                 "title":  "Hírek és fejlesztési naplók",
+                                                                 "text":  "Minden szerverfrissítésről és közelgő eseményről azonnal értesítést kapsz."
+                                                             },
+                                                             {
+                                                                 "icon":  "🤝",
+                                                                 "title":  "Gyors támogatás és frakciók",
+                                                                 "text":  "Ha elakadtál, az admincsapat gyorsan segít, és itt jelentkezhetsz frakciókba vagy csapattagnak is."
+                                                             }
+                                                         ]
+                                      },
+                          "date":  "2026-12-22",
+                          "image":  "https://raw.githubusercontent.com/koverke111/originRoleplay-launcher-release/main/logo.png",
+                          "title":  "Csatlakozz a Discord szerverünkhöz!",
+                          "body":  "A legfrissebb hírekért, fejlesztési naplókért, frakciókérelmekért és segítségkérésért csatlakozz a hivatalos Discord közösségünkhöz!"
+                      }
+                  ],
+        "Count":  8
     }
 ]
