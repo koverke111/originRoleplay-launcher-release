@@ -1,5 +1,11 @@
 [
   {
+    "title": "Launcher frissítés v1.0.25",
+    "date": "2026-12-23",
+    "tag": "Újdonság",
+    "body": "Ha új frissítés érhető el és mégis a JÁTÉK gombra kattintasz, mostantól egy figyelmeztető ablak segít egy kattintással elindítani a frissítést (vagy ha akarod, a Mégis játszom gombbal tovább léphetsz). Emellett pontosítottuk a Hibajelentés bal oldali paneljének alját is."
+  },
+  {
     "title": "Launcher frissítés v1.0.24",
     "date": "2026-12-23",
     "tag": "Design",
